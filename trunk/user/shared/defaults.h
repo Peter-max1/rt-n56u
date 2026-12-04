@@ -44,6 +44,9 @@
 #define DEF_WLAN_2G_PSK		"1234567890"
 #define DEF_WLAN_5G_PSK		"1234567890"
 
+#define DEF_USB_MODEM_ENABLE "1"
+#define DEF_USB_MODEM_TYPE "ndis"
+
 #define DEF_ROOT_PASSWORD	"password"
 #define DEF_SMB_WORKGROUP	"WORKGROUP"
 #define DEF_TIMEZONE		"CST-8"
