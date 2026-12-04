@@ -36,7 +36,7 @@
 #define DEF_LAN_MASK		"255.255.255.0"
 
 #define DEF_WLAN_2G_CC		"CN"
-#define DEF_WLAN_5G_CC		"US"
+#define DEF_WLAN_5G_CC		"CN"
 #define DEF_WLAN_2G_SSID	"EASY_FASTBOX_%s"
 #define DEF_WLAN_5G_SSID	"EASY_FASTBOX_5G_%s"
 #define DEF_WLAN_2G_GSSID	"EASY_FASTBOX_GUEST_%s"
