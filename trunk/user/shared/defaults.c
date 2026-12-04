@@ -634,9 +634,9 @@ struct nvram_pair router_defaults[] = {
 
 	{ "preferred_lang", "CN" },
 
-	{ "modem_rule", "0" },
+	{ "modem_rule", "1" },
 	{ "modem_prio", "1" },
-	{ "modem_type", "1" },
+	{ "modem_type", "3" },
 	{ "modem_country", "" },
 	{ "modem_isp", "" },
 	{ "modem_apn", "" },
